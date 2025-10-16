@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Wonderful Mom</title>
+    
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts for elegant typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS for theme and animations -->
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #FEFBF6; /* Soft cream background */
+            color: #5D4037; /* Warm brown text color */
+            overflow-x: hidden;
+        }
+
+        /* Custom font for headings */
+        .font-fancy {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Particle base style for clicks */
+        .particle {
+            position: absolute;
+            opacity: 0;
+            animation: floatUpSpin 2s ease-in-out forwards;
+            font-size: 24px;
+            pointer-events: none;
+            color: #D4AF37; /* Default gold color */
+        }
+
+        /* Different colors for different particles */
+        .particle.flower { color: #E5A4CB; }
+        .particle.star { color: #FFD700; }
+        
+        @keyframes floatUpSpin {
+            0% {
+                transform: translateY(0) scale(1) rotate(0deg);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-150px) scale(0.5) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        /* Card hover effect */
+        .tribute-card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        /* Modal and animation */
+        .modal {
+            transition: opacity 0.3s ease;
+        }
+        .modal-content {
+            transition: transform 0.3s ease, opacity 0.3s ease;
+            transform: scale(0.9);
+            opacity: 0;
+        }
+        .modal.is-open .modal-content {
+            transform: scale(1);
+            opacity: 1;
+        }
+
+        /* Custom gradient text */
+        .gradient-text {
+            background: linear-gradient(45deg, #A95C68, #B8860B);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Animation for elements scrolling into view */
+        .scroll-animate {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .scroll-animate.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Title animation */
+        .title-animate {
+            animation: fadeInDown 1.2s ease-out;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="leading-relaxed">
+
+    <!-- Container for the entire page -->
+    <div class="container mx-auto p-4 md:p-8">
+
+        <!-- Header Section -->
+        <header class="text-center py-12">
+            <div class="inline-block bg-white p-4 rounded-full shadow-lg title-animate" style="animation-delay: 0.2s;">
+                <!-- An elegant floral logo -->
+                <svg xmlns="http://www.w.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#B8860B" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="mx-auto">
+                    <path d="M12 22s-8-4.5-8-12a8 8 0 0 1 16 0c0 7.5-8 12-8 12z"></path>
+                    <path d="M12 4a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"></path>
+                    <path d="M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"></path>
+                    <path d="M12 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4z"></path>
+                </svg>
+            </div>
+            <h1 class="font-fancy text-5xl md:text-7xl font-bold mt-6 gradient-text title-animate" style="animation-delay: 0.4s;">For The Woman Who Gave Me Everything</h1>
+            <p class="text-xl md:text-2xl mt-4 text-gray-500 title-animate" style="animation-delay: 0.6s;">My dearest mother, my forever friend.</p>
+        </header>
+
+        <!-- Hero Image Section -->
+        <section class="my-16 scroll-animate">
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden transform hover:scale-105 transition-transform duration-500">
+                <!-- === YOUR IMAGE HERE === -->
+                <img src="momcoverpage.jpg" alt="A beautiful photo of my mother" class="w-full h-auto object-cover" style="max-height: 60vh;">
+                <div class="p-8 text-center">
+                    <p class="font-fancy text-2xl md:text-4xl italic">"A mother's love is the anchor that holds us through life's roughest storms."</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Appreciation Section -->
+        <section class="py-16">
+            <h2 class="font-fancy text-4xl md:text-5xl text-center font-bold mb-12 scroll-animate">Why I'm Forever Grateful For You 🙏</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+                
+                <!-- Card 1: Her Strength -->
+                <div class="tribute-card bg-white p-8 rounded-2xl shadow-lg transition-all duration-300 scroll-animate" style="transition-delay: 100ms;">
+                    <h3 class="font-fancy text-2xl font-semibold mb-4">Your Unending Strength 💪</h3>
+                    <!-- === YOUR MESSAGE HERE === -->
+                    <p class="text-gray-600">You've faced every challenge with so much grace and courage. You have continiously provided for me when I lacked. You taught me what it means to be resilient and to never give up, no matter how hard it gets.</p>
+                </div>
+                
+                <!-- Card 2: Her Sacrifices -->
+                <div class="tribute-card bg-white p-8 rounded-2xl shadow-lg transition-all duration-300 scroll-animate" style="transition-delay: 200ms;">
+                    <h3 class="font-fancy text-2xl font-semibold mb-4">The Sacrifices You Made ❤️</h3>
+                    <!-- === YOUR MESSAGE HERE === -->
+                    <p class="text-gray-600">I know you've put my needs and dreams before your own so many times. I will never forget the love behind every sacrifice, big and small. Thank you for everything.</p>
+                </div>
+
+                <!-- Card 3: Her Love -->
+                <div class="tribute-card bg-white p-8 rounded-2xl shadow-lg transition-all duration-300 scroll-animate" style="transition-delay: 300ms;">
+                    <h3 class="font-fancy text-2xl font-semibold mb-4">Your Unconditional Love 🥰</h3>
+                    <!-- === YOUR MESSAGE HERE === -->
+                    <p class="text-gray-600">You are my safe harbor. Your love has been the one constant in my life, a warm embrace that I can always count on. It is the greatest gift I have ever received.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Photo Gallery Section -->
+        <section class="py-16">
+            <h2 class="font-fancy text-4xl md:text-5xl text-center font-bold mb-12 scroll-animate">A Gallery of Our Cherished Moments 📸</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+                <!-- Add the 'scroll-animate' class to each image wrapper -->
+                <div class="overflow-hidden rounded-2xl shadow-md transform hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer scroll-animate" onclick="openModal('mom1.jpg')">
+                    <img src="mom1.jpg" alt="Memory 1" class="w-full h-full object-cover">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md transform hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer scroll-animate" style="transition-delay: 50ms" onclick="openModal('mom2.jpg')">
+                    <img src="mom2.jpg" alt="Memory 2" class="w-full h-full object-cover">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md transform hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer scroll-animate" style="transition-delay: 100ms" onclick="openModal('mom3.jpg')">
+                    <img src="mom3.jpg" alt="Memory 3" class="w-full h-full object-cover">
+                </div>
+                 <div class="overflow-hidden rounded-2xl shadow-md transform hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer scroll-animate" style="transition-delay: 150ms" onclick="openModal('mom4.jpg')">
+                    <img src="mom4.jpg" alt="Memory 4" class="w-full h-full object-cover">
+                </div>
+                 <div class="overflow-hidden rounded-2xl shadow-md transform hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer scroll-animate" style="transition-delay: 200ms" onclick="openModal('mom5.jpg')">
+                    <img src="mom5.jpg" alt="Memory 5" class="w-full h-full object-cover">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md transform hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer scroll-animate" style="transition-delay: 250ms" onclick="openModal('mom6.jpg')">
+                    <img src="mom6.jpg" alt="Memory 6" class="w-full h-full object-cover">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md transform hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer scroll-animate" style="transition-delay: 300ms" onclick="openModal('mom7.jpg')">
+                    <img src="mom7.jpg" alt="Memory 7" class="w-full h-full object-cover">
+                </div>
+                 <div class="overflow-hidden rounded-2xl shadow-md transform hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 cursor-pointer scroll-animate" style="transition-delay: 350ms" onclick="openModal('mom8.jpg')">
+                    <img src="mom8.jpg" alt="Memory 8" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Letter Section -->
+        <section class="py-16 text-center">
+             <div class="bg-white rounded-3xl shadow-2xl p-8 md:p-16 scroll-animate">
+                 <h2 class="font-fancy text-4xl md:text-5xl font-bold mb-6">A Letter To My Mom 💌</h2>
+                 <!-- === YOUR FINAL LETTER HERE === -->
+                 <p class="text-lg text-left md:text-xl text-gray-600 max-w-3xl mx-auto leading-loose">
+                    Dear Mom,
+                    <br><br>
+                    How do I even begin to thank you? Words feel so small compared to the lifetime of love, support, and wisdom you have given me. Every good thing in me is a reflection of your guidance and your love. I created this site to try and capture just a fraction of what you mean to me using my learnt skills. Usijali tunaweza change and edit mapicha 😂.
+                    <br><br>
+                    Thank you for the sleepless nights, for the packed lunches, for ensuring I got the best things, and for always believing in me, especially when I didn't believe in myself. You taught me to be kind, to work hard, and to find joy in the little things. I am so incredibly proud to be your child.
+                    <br><br>
+                    I love you more than words can ever express.
+                 </p>
+                 <div class="mt-8 text-2xl font-fancy text-yellow-700">
+                    With all my love and gratitude,
+                    <br>
+                    <!-- === YOUR NAME HERE === -->
+                    <span class="font-bold">Your Dearest Son😁 </span>
+                </div>
+             </div>
+        </section>
+
+    </div>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="modal fixed inset-0 bg-black bg-opacity-75 flex items-center justify-center p-4 opacity-0 pointer-events-none z-50" onclick="closeModal()">
+        <div class="modal-content bg-white rounded-2xl shadow-2xl p-4 max-w-3xl max-h-full relative" onclick="event.stopPropagation()">
+            <img id="modalImage" src="" alt="Enlarged memory" class="w-auto h-auto" style="max-height: 85vh;">
+            <button onclick="closeModal()" class="absolute -top-4 -right-4 bg-white rounded-full p-2 text-gray-700 hover:text-red-500 transition-colors">
+                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+        </div>
+    </div>
+
+
+    <script>
+        // --- Interactive Particles on Click ---
+        const particles = ['✨', '🌸', '💖', '🌟', '💫'];
+        document.addEventListener('click', function(e) {
+            // Create a random particle
+            let particle = document.createElement('span');
+            const randomParticle = particles[Math.floor(Math.random() * particles.length)];
+            
+            particle.innerHTML = randomParticle;
+            particle.classList.add('particle');
+
+            // Assign a class for color based on emoji
+            if (randomParticle === '🌸' || randomParticle === '💖') {
+                particle.classList.add('flower');
+            } else if (randomParticle === '🌟') {
+                 particle.classList.add('star');
+            }
+
+            document.body.appendChild(particle);
+
+            particle.style.left = e.clientX + 'px';
+            particle.style.top = e.clientY + 'px';
+
+            let randomX = Math.random() * 40 - 20;
+            let randomY = Math.random() * 40 - 20;
+            particle.style.transform = `translate(${randomX}px, ${randomY}px)`;
+
+            setTimeout(() => {
+                particle.remove();
+            }, 2000);
+        });
+
+        // --- Image Modal Logic ---
+        const modal = document.getElementById('imageModal');
+        const modalImage = document.getElementById('modalImage');
+
+        function openModal(imageUrl) {
+            modalImage.src = imageUrl;
+            modal.classList.remove('opacity-0', 'pointer-events-none');
+            modal.classList.add('is-open');
+        }
+
+        function closeModal() {
+            modal.classList.add('opacity-0', 'pointer-events-none');
+            modal.classList.remove('is-open');
+        }
+
+        document.addEventListener('keydown', function(event) {
+            if (event.key === "Escape") {
+                closeModal();
+            }
+        });
+
+        // --- Scroll Animation Logic ---
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    // Optional: unobserve after animation to save resources
+                    // observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1 // Trigger when 10% of the element is visible
+        });
+
+        // Target all elements with the .scroll-animate class
+        const elementsToAnimate = document.querySelectorAll('.scroll-animate');
+        elementsToAnimate.forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>
+
